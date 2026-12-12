@@ -1,6 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Utkarsh%20Arora&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Full-stack%20engineer%20%C2%B7%20LLM%20agents%20%C2%B7%20systems&descSize=18&descAlignY=58" width="100%" alt="Utkarsh Arora banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=190&section=header&text=Utkarsh%20Arora&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Full-stack%20engineer%20%C2%B7%20AI%20agents%20%C2%B7%20systems&descSize=18&descAlignY=58" width="100%" alt="Utkarsh Arora banner"/>
 
-I build full-stack products and the AI plumbing behind them: React and TypeScript on the front, FastAPI and Postgres behind it, and code-level guardrails around the model. I spent 3 years as a full-stack engineer at Wipro on a B2B fintech invoicing platform and completed my MS in CS at NYU Courant in May 2026. I also like going low-level, from OS internals to CUDA kernels.
+I build full-stack products and the AI agents behind them: React and TypeScript on the front, FastAPI and Postgres behind it, and code-level guardrails around the model. I spent 3 years as a full-stack engineer at Wipro on a B2B fintech invoicing platform and completed my MS in CS at NYU Courant in May 2026. I also like going low-level, from OS internals to CUDA kernels.
 
 **[LinkedIn](https://linkedin.com/in/utkarsharora10)** · **[Email](mailto:utkarsharora18@gmail.com)** · **[Resume](https://drive.google.com/file/d/1b1r3OlY0FQn8xpnBeMb3qinAByiM3fhs/view?usp=sharing)**
 
@@ -14,7 +14,7 @@ I build full-stack products and the AI plumbing behind them: React and TypeScrip
 
 ### Featured work
 
-**AI apps with guardrails in code, not in the prompt**
+**AI agents with guardrails in code, not in the prompt**
 
 | Project                                                                                                                                                  | What it does                                                                                                                                   | The part worth reading                                                                                                                                                                                                           |
 | :------------------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -53,7 +53,7 @@ I build full-stack products and the AI plumbing behind them: React and TypeScrip
 
 1. **Start from the user's friction.** At Wipro that meant cutting 2 to 3 page navigations from every invoice approval. In a hackathon it meant giving small businesses a way into Super Bowl hype without a TV budget.
 
-2. **Verify, don't assume.** I check kernel output against expected results, and I treat AI output as untrusted input that code has to approve.
+2. **Verify, don't assume.** I check kernel output against expected results, and I treat model output as untrusted input that code has to approve.
 
 3. **Measure, and keep only what helps.** When buffering made my GEMM kernel slower, I took it out. Every number I report says what it was measured against.
 
