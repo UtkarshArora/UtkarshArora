@@ -2,7 +2,7 @@
 
 I build full-stack products and the AI agents behind them: React and TypeScript on the front, FastAPI and Postgres behind it, and code-level guardrails around the model. I spent 3 years as a full-stack engineer at Wipro on a B2B fintech invoicing platform and completed my MS in CS at NYU Courant in May 2026. I also like going low-level, from OS internals to CUDA kernels.
 
-**[LinkedIn](https://linkedin.com/in/utkarsharora10)** · **[Email](mailto:utkarsharora18@gmail.com)** · **[Resume](https://drive.google.com/file/d/1b1r3OlY0FQn8xpnBeMb3qinAByiM3fhs/view?usp=sharing)**
+**[LinkedIn](https://linkedin.com/in/utkarsharora10)** · **[Email](mailto:utkarsharora18@gmail.com)** · **[CV](https://drive.google.com/file/d/1oghWA5fwHVyMxJYYfYoeXoeRskCK-ieS/view?usp=sharing)**
 
 ### Right now
 
