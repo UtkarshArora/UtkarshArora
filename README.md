@@ -73,7 +73,7 @@ I build full-stack products and the AI agents behind them: React and TypeScript 
 | When                  | Where                   | Role                                                                                                                                                                                 |
 | :-------------------- | :---------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Now                   | Easley-Dunn Productions | Software Developer Intern                                                                                                                                                            |
-| Feb 2026 to Apr 2026  | NYU Lindsay Lab         | Research Assistant, wildlife detection (RT-DETR vs YOLOv11)                                                                                                                          |
+| June 2025 to Apr 2026 | NYU Lindsay Lab         | Research Assistant, wildlife detection (RT-DETR vs YOLOv11)                                                                                                                          |
 | Sept 2024 to May 2026 | NYU Courant             | MS Computer Science                                                                                                                                                                  |
 | Jul 2021 to Jul 2024  | Wipro                   | Software Engineer, full-stack on a B2B fintech invoicing platform. Redesigned invoice approvals to save 100+ page navigations a day, mentored 2 new engineers, ran monthly releases. |
 
