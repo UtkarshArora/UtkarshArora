@@ -8,7 +8,7 @@ I build full-stack products and the AI agents behind them: React and TypeScript 
 
 - Software Developer Intern at **Easley-Dunn Productions**, building a React/TypeScript frontend and data visualizations
 - Next on [expense-assistant](https://github.com/UtkarshArora/expense-assistant): an eval suite gated in CI, and streaming responses
-- Open to full-stack, AI engineering, and forward-deployed roles
+- Open to Full-stack, FrontEnd, AI engineering, and forward-deployed roles
 
 ---
 
