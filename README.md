@@ -51,15 +51,20 @@ I build full-stack products and the AI agents behind them: React and TypeScript 
 
 ### How I build
 
-1. **Start from the user's friction.** At Wipro that meant cutting 2 to 3 page navigations from every invoice approval. In a hackathon it meant giving small businesses a way into Super Bowl hype without a TV budget.
+1. **Start from the user's friction.** The best feature is the one that removes a step someone repeats every day.<br>
+   _Example: at Wipro, I cut 2 to 3 page navigations from every invoice approval._
 
-2. **Verify, don't assume.** I check kernel output against expected results, and I treat model output as untrusted input that code has to approve.
+2. **Verify, don't assume.** Output only counts once it's checked, whether it comes from my own optimized code or from an AI model.<br>
+   _Example: my GPU benchmark compares the fast result against a simple, known-correct version, and my AI agents run model output through code checks before acting on it._
 
-3. **Measure, and keep only what helps.** When buffering made my GEMM kernel slower, I took it out. Every number I report says what it was measured against.
+3. **Measure, and say what the number means.** An optimization stays only if the numbers show it helps, and every result says what it was compared against.<br>
+   _Example: my GEMM kernel's 6.6x speedup is measured against my own FP32 kernel, not NVIDIA's libraries._
 
-4. **Understand the layer below.** I've built a transformer, an OS, and Tensor Core kernels from scratch, so I know what my tools are doing under the hood.
+4. **Understand the layer below.** Knowing how my tools work makes me faster at using and debugging them.<br>
+   _Example: I've built a transformer from scratch, simulated an OS scheduler and memory manager, and hand-written GPU kernels._
 
-5. **Ship, then harden.** I build a working version fast, then add tests, CI, and auth. At Wipro I ran monthly production releases.
+5. **Ship in small, safe slices.** Each version works end to end and is safe for whoever can use it at that point.<br>
+   _Example: the expense assistant started as a local, single-user tool whose database access was read-only from day one. Before opening it to more users, I added Auth0 sign-in, roles and Postgres row-level security. At Wipro, I ran monthly production releases._
 
 ---
 
